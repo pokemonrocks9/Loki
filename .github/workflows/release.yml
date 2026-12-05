@@ -37,7 +37,7 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Build Release Artifacts
-        run: ./gradlew assembleRelease bundleRelease
+        run: ./gradlew :app:assembleDebug
 
       - name: Prepare & Sign APK
         env:
